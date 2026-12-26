@@ -57,37 +57,16 @@ flowchart TD
 
 ### Components
 
-  -----------------------------------------------------------------------
-  Component                           Responsibility
-  ----------------------------------- -----------------------------------
-  Root agent                          Collects requirements, coordinates
-                                      specialists, manages the overall
-                                      plan and produces the final
-                                      summary.
-
-  Travel agent                        Searches for flight options using
-                                      the Kiwi MCP server.
-
-  Venue agent                         Searches for venues using the
-                                      wedding location and guest count.
-
-  Chef agent                          Searches for caterers and supports
-                                      menu and food-quantity planning.
-
-  Playlist agent                      Queries the SQLite music database
-                                      and calculates playlist duration
-                                      and cost.
-
-  `WeddingState`                      Stores wedding details,
-                                      preferences, recommendations, and
-                                      budget information.
-
-  `update_state`                      Updates the root agent's wedding
-                                      state with new information.
-
-  `allocate_budget`                   Validates a proposed allocation
-                                      against the total wedding budget.
-  -----------------------------------------------------------------------
+| Component | Responsibility |
+|---|---|
+| Root agent | Collects requirements, coordinates specialist agents, manages the overall plan, and produces the final summary. |
+| Travel agent | Searches for flight options using the Kiwi MCP server. |
+| Venue agent | Searches for venues based on the wedding location and guest count. |
+| Chef agent | Searches for caterers and supports menu and food-quantity planning. |
+| Playlist agent | Queries the SQLite music database and calculates playlist duration and cost. |
+| `WeddingState` | Stores wedding details, preferences, recommendations, and budget information. |
+| `update_state` | Updates the root agent's wedding state with new information. |
+| `allocate_budget` | Validates proposed budget allocations against the total wedding budget. |
 
 ## Repository structure
 
