@@ -1,0 +1,7 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "agent": "./src/wedding_planner/agent.py:graph"
+    },
+    "env": "./.env"
+  }
